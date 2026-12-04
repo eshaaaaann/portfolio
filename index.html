@@ -114,6 +114,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 .wrow .desc{color:var(--mut);font-size:15px;line-height:1.55;max-width:36ch}
 .wrow .go{display:inline-block;margin-top:10px;font-size:15px;color:var(--acc);font-weight:500}
 .wimg{display:none}
+.tm{display:grid;place-items:center;width:100%;height:100%;background:#0E1424;color:#fff;font-size:clamp(28px,3vw,40px);font-weight:500;letter-spacing:-.03em}
+.tm span{color:#7C93FF}
 .pv{position:fixed;z-index:30;top:0;left:0;width:400px;height:320px;margin:-160px 0 0 -200px;pointer-events:none;overflow:hidden;transform:scale(0);transition:transform .45s var(--ease)}
 .pv.on{transform:scale(1)}
 .pv-slides{height:100%;transition:transform .55s var(--ease)}
@@ -282,6 +284,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
   <section class="work" id="work">
     <h2 class="label">Recent work</h2>
     <div class="wlist" id="wlist">
+      <a class="wrow" data-i="3" href="https://eshaaaaann.github.io/TradeMind-AI/" target="_blank" rel="noopener">
+        <div><div class="wimg"><div class="tm">TradeMind <span>AI</span></div></div><h3>TradeMind AI</h3></div>
+        <div><p class="cat">AI &amp; FinTech</p><p class="desc">Market intelligence and a virtual trading simulator, with FinBERT news sentiment, stock insights and portfolio analytics. React, Flask, MongoDB.</p><span class="go">Visit site</span></div>
+      </a>
       <div class="wrow" data-i="0">
         <div><div class="wimg" style="background:#DCE2EE"><img src="chatbot.png" alt="Restaurant chatbot screenshot" loading="lazy"></div><h3>Restaurant Chatbot</h3></div>
         <div><p class="cat">AI &amp; Automation</p><p class="desc">WhatsApp bot for menu browsing, table bookings, orders, reviews and automated business reports. Python, Flask, OpenAI API.</p></div>
@@ -393,6 +399,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
     <div class="pv-slide" style="background:#DCE2EE"><img src="chatbot.png" alt=""></div>
     <div class="pv-slide" style="background:#E7E4DC"><img src="reskilled.png" alt=""></div>
     <div class="pv-slide" style="background:#1F2740"><img src="Anvil.png" alt=""></div>
+    <div class="pv-slide"><div class="tm">TradeMind <span>AI</span></div></div>
   </div>
 </div>
 <div class="cur" id="cur" aria-hidden="true">View</div>
